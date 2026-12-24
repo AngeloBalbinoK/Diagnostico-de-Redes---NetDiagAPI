@@ -1,1 +1,1 @@
-# Diagn-stico-de-Redes---NetDiagAPI
+# Diagnostico-de-Redes---NetDiagAPI
