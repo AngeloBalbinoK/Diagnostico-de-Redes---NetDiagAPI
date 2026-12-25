@@ -1,5 +1,5 @@
 from datetime import datetime, timezone
-from FastAPI import FastAPI
+from fastapi import FastAPI
 
 app = FastAPI(
     title="NetPulse",
